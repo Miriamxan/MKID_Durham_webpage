@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "Group Leader"
+title: Group Leader
 permalink: /members/people/
 ---
 
-**Prof. Kieran O’Brien**  
-Group Leader, Centre for Advanced Instrumentation (CfAI), Durham University  
+{% include member-group.html ids="leader" show_heading=false %}
 
-[Durham University profile](https://www.durham.ac.uk/staff/kieran-s-obrien/)
+<p style="text-align:center"><a href="{{ '/people/' | relative_url }}">&larr; Meet the whole team</a></p>

@@ -1,27 +1,42 @@
 ---
 layout: page
-title: Members
-subtitle: Current members of the MKID Durham Group at CfAI, Durham University
+title: Our Team
+subtitle: The people behind the MKID Durham Group at the Centre for Advanced Instrumentation, Durham University
+permalink: /people/
 ---
 
-<center>
-  <img width="800" src="/assets/mkid_team.jpg" alt="MKID Durham Group, 2025" />
-</center>
-<br/>
+{%- comment -%}
+  To show a group photo, upload it as /assets/img/team/group-photo.jpg
+  and it will appear here automatically.
+{%- endcomment -%}
+{%- assign group_photo = site.static_files | where: "path", "/assets/img/team/group-photo.jpg" | first -%}
+{%- if group_photo %}
+<figure class="team-photo">
+  <img src="{{ group_photo.path | relative_url }}" alt="The MKID Durham Group">
+  <figcaption>The MKID Durham Group</figcaption>
+</figure>
+{%- endif %}
 
-| Role | Name (with link to Departmental or CfAI page) |
-|---|---|
-| **Group Leader:** | [Prof. Kieran O’Brien](https://www.durham.ac.uk/staff/kieran-s-obrien/) |
-| **FPGA Engineer:** | [Dr. Deli Geng](https://www.durham.ac.uk/staff/deli-geng/) |
-| **Postdocs:** | [Aurélie Magniez](https://www.durham.ac.uk/staff/aurelie-magniez/) |
-|  | [James Gill-Fleming](https://www.durham.ac.uk/staff/james-p-fleming/) |
-| **PhD Students:** | [Meryem Kübra Dağ](https://www.durham.ac.uk/staff/kubra-dag/) |
-|  | [Jeremi Grabas](https://www.durham.ac.uk/staff/jeremi-grabas/) |
-|  | [Isabel Crossley](https://www.durham.ac.uk/staff/isabel-crossley/) |
+<p class="team-intro">
+The MKID Durham Group is part of the
+<a href="https://www.durham.ac.uk/research/institutes-and-centres/advanced-instrumentation/">Centre for Advanced Instrumentation (CfAI)</a>.
+We develop and apply <strong>Microwave Kinetic Inductance Detectors (MKIDs)</strong> for next-generation instrumentation in astronomy, microscopy and beyond.
+</p>
 
----
+<ul class="team-jump">
+{%- for g in site.data.members.groups %}
+  {%- if g.people.size > 0 %}
+  <li><a href="#{{ g.id }}">{{ g.heading }}</a></li>
+  {%- endif %}
+{%- endfor %}
+  <li><a href="{{ '/people/alumni/' | relative_url }}">Former Members</a></li>
+</ul>
 
-### Group Overview
+{% include member-group.html ids="leader,staff,postdocs,phd" %}
 
-The **MKID Durham Group** is part of the [Centre for Advanced Instrumentation (CfAI)](https://www.durham.ac.uk/research/institutes-and-centres/advanced-instrumentation/), focusing on the application of **Microwave Kinetic Inductance Detectors (MKIDs)** for next-generation instrumentation. 
-
+<div class="team-cta">
+  <h2>Join us</h2>
+  <p>We are always interested in hearing from motivated students and researchers.
+  See <a href="{{ '/members/people/opportunities/' | relative_url }}">current opportunities</a>
+  or <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</p>
+</div>

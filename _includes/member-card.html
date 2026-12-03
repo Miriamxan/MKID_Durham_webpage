@@ -1,0 +1,39 @@
+{%- comment -%}
+  One person card. Usage: {% include member-card.html person=p %}
+{%- endcomment -%}
+{%- assign p = include.person -%}
+{%- assign clean = p.name | remove: "Prof. " | remove: "Dr. " -%}
+{%- assign parts = clean | split: " " -%}
+<article class="member-card">
+  <div class="member-photo">
+    {%- if p.photo -%}
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+    {%- else -%}
+      <span class="member-initials" aria-hidden="true">{{ parts.first | slice: 0 }}{% if parts.size > 1 %}{{ parts.last | slice: 0 }}{% endif %}</span>
+    {%- endif -%}
+  </div>
+  <div class="member-body">
+    <h3 class="member-name">
+      {%- if p.links.profile -%}<a href="{{ p.links.profile }}">{{ p.name }}</a>{%- else -%}{{ p.name }}{%- endif -%}
+    </h3>
+    {%- if p.title %}<p class="member-title">{{ p.title }}</p>{% endif %}
+    {%- if p.affiliation %}<p class="member-affiliation">{{ p.affiliation }}</p>{% endif %}
+    {%- if p.bio %}<p class="member-bio">{{ p.bio }}</p>{% endif %}
+    {%- if p.interests %}
+    <ul class="member-tags">
+      {%- for t in p.interests %}<li>{{ t }}</li>{% endfor -%}
+    </ul>
+    {%- endif %}
+    {%- if p.links %}
+    <ul class="member-links">
+      {%- if p.links.profile %}<li><a href="{{ p.links.profile }}" title="Durham University profile" aria-label="{{ p.name }} - Durham University profile"><i class="fas fa-university"></i></a></li>{% endif -%}
+      {%- if p.links.orcid %}<li><a href="{{ p.links.orcid }}" title="ORCID" aria-label="{{ p.name }} - ORCID"><i class="fab fa-orcid"></i></a></li>{% endif -%}
+      {%- if p.links.scholar %}<li><a href="{{ p.links.scholar }}" title="Google Scholar" aria-label="{{ p.name }} - Google Scholar"><i class="fas fa-graduation-cap"></i></a></li>{% endif -%}
+      {%- if p.links.github %}<li><a href="{{ p.links.github }}" title="GitHub" aria-label="{{ p.name }} - GitHub"><i class="fab fa-github"></i></a></li>{% endif -%}
+      {%- if p.links.linkedin %}<li><a href="{{ p.links.linkedin }}" title="LinkedIn" aria-label="{{ p.name }} - LinkedIn"><i class="fab fa-linkedin"></i></a></li>{% endif -%}
+      {%- if p.links.website %}<li><a href="{{ p.links.website }}" title="Personal website" aria-label="{{ p.name }} - personal website"><i class="fas fa-globe"></i></a></li>{% endif -%}
+      {%- if p.links.email %}<li><a href="mailto:{{ p.links.email }}" title="Email" aria-label="Email {{ p.name }}"><i class="fas fa-envelope"></i></a></li>{% endif -%}
+    </ul>
+    {%- endif %}
+  </div>
+</article>

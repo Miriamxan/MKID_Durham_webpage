@@ -1,0 +1,83 @@
+# ------------------------------------------------------------------
+# MKID Durham Group - team members
+#
+# This is the ONLY file you need to edit to add, change or remove people.
+# Every People page (Our Team, Group Leader, Postdocs, PhD Students,
+# Former Members) is built automatically from this list.
+#
+# Fields (all optional except name):
+#   name:      Full name
+#   title:     Short role shown under the name
+#   affiliation: Centre / department line
+#   photo:     Path to a square photo, e.g. /assets/img/people/jane-doe.jpg
+#              (leave out to show the person's initials instead)
+#   bio:       One or two sentences
+#   interests: List of short research-interest tags
+#   links:     profile, orcid, website, email, github, linkedin, scholar
+#
+# Former members go under "alumni" with name, role, years and now.
+# ------------------------------------------------------------------
+
+groups:
+  - id: leader
+    heading: Group Leader
+    people:
+      - name: Prof. Kieran O'Brien
+        title: Group Leader
+        affiliation: Centre for Advanced Instrumentation (CfAI), Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/kieran-s-obrien/
+
+  - id: staff
+    heading: Research Staff & Engineers
+    people:
+      - name: Dr. Deli Geng
+        title: FPGA Engineer
+        affiliation: Centre for Advanced Instrumentation (CfAI), Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/deli-geng/
+
+  - id: postdocs
+    heading: Postdoctoral Researchers
+    people:
+      - name: Dr. Aurélie Magniez
+        title: Postdoctoral Research Associate
+        affiliation: Department of Physics, CfAI, Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/aurelie-magniez/
+
+      - name: Dr. James Gill-Fleming
+        title: Postdoctoral Research Associate
+        affiliation: Department of Physics, CfAI, Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/james-p-fleming/
+          orcid: https://orcid.org/0000-0003-3463-0046
+          website: https://linktr.ee/flemingjp
+
+  - id: phd
+    heading: PhD Students
+    people:
+      - name: Meryem Kübra Dağ
+        title: PhD Student
+        affiliation: CfAI & Centre for Extragalactic Astronomy (CEA), Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/meryem-k-dag/
+
+      - name: Isabel Crossley
+        title: PhD Student
+        affiliation: Centre for Advanced Instrumentation (CfAI), Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/isabelle-crossley/
+
+      - name: Jeremi M. Grabas
+        title: PhD Student
+        affiliation: Centre for Advanced Instrumentation (CfAI), Durham University
+        links:
+          profile: https://www.durham.ac.uk/staff/jeremi-m-grabas/
+
+# Former members, newest first. Example:
+#  - name: Dr. Jane Doe
+#    role: PhD Student
+#    years: 2019-2023
+#    now: Postdoc at University X
+alumni: []
