@@ -44,7 +44,7 @@ social-network-links:
   youtube: /channel/UCquDXrbIey5fRqxwYo_ndbQ
   google-scholar: citations?user=iHJKYjIAAAAJ&hl=en
 
-    custom:
+  custom:
     - title: ResearchGate
       url: "https://www.researchgate.net/lab/Durham-MKID-Lab-Kieran-OBrien"
       icon: "fab fa-researchgate"
