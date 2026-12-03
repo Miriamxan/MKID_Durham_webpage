@@ -12,7 +12,7 @@
   {%- unless include.show_heading == false %}
   <h2 class="member-group-heading">{{ g.heading }}</h2>
   {%- endunless %}
-  <div class="member-grid{% if g.id == 'leader' %} member-grid--featured{% endif %}">
+  <div class="member-grid">
     {%- for person in g.people %}
     {% include member-card.html person=person %}
     {%- endfor %}
