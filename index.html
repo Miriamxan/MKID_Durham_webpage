@@ -1,30 +1,153 @@
 ---
-layout: page
+layout: landing
 title: MKID Lab Durham
-subtitle: The MKID Durham Group advances the application of Microwave Kinetic Inductance Detectors (MKIDs) as versatile photon-counting sensors, enabling high-precision spectroscopy and time-resolved studies across astronomy, biology, and other areas of experimental science.
+description: The MKID Durham Group develops Microwave Kinetic Inductance Detectors (MKIDs), superconducting single-photon detectors for astronomy, microscopy and beyond.
 ---
 
-<p>
-Learn more about MKIDs <a href="{{ '/mkid/' | relative_url }}">here</a>.
-</p>
+<!-- ===================== HERO ===================== -->
+<section class="home-hero">
+  <div class="container-md">
+    <div class="home-hero-inner">
+      <div class="home-hero-text">
+        <p class="home-eyebrow">Centre for Advanced Instrumentation &middot; Durham University</p>
+        <h1>Counting every photon</h1>
+        <p class="home-lead">
+          The MKID Durham Group develops <strong>Microwave Kinetic Inductance Detectors (MKIDs)</strong>:
+          superconducting sensors that detect single photons and measure the energy and arrival time of each one.
+          We build them into new instruments for astronomy, biology and beyond.
+        </p>
+        <div class="home-actions">
+          <a class="home-btn home-btn--primary" href="{{ '/projects/' | relative_url }}">Explore our research</a>
+          <a class="home-btn home-btn--ghost" href="{{ '/people/' | relative_url }}">Meet the team</a>
+        </div>
+      </div>
+      <div class="home-hero-logo">
+        <img src="{{ '/assets/img/logo-large.png' | relative_url }}" alt="MKID Lab Durham logo">
+      </div>
+    </div>
+  </div>
+</section>
 
-<center>
-  <img width="800" src="assets/img/group_photo.png" alt="MKID group photo" />
-</center>
-<br>
+<!-- ===================== WHAT WE DO ===================== -->
+<section class="home-section">
+  <div class="container-md">
+    <h2 class="home-heading">What we do</h2>
+    <p class="home-sub">MKIDs offer single-photon sensitivity, intrinsic energy resolution and microsecond timing, with no read noise. <a href="{{ '/mkids/' | relative_url }}">Learn how MKIDs work &rarr;</a></p>
+    <div class="home-grid home-grid--3">
+      <div class="home-feature">
+        <div class="home-feature-icon"><i class="fas fa-star"></i></div>
+        <h3>Astronomical instrumentation</h3>
+        <p>MKID spectrographs and wavefront sensors for the next generation of telescopes, from time-domain astronomy to exoplanet imaging.</p>
+      </div>
+      <div class="home-feature">
+        <div class="home-feature-icon"><i class="fas fa-microscope"></i></div>
+        <h3>Life sciences</h3>
+        <p>Filter-free, energy-resolved fluorescence microscopy that sees in colour, one photon at a time, under very low light.</p>
+      </div>
+      <div class="home-feature">
+        <div class="home-feature-icon"><i class="fas fa-microchip"></i></div>
+        <h3>Detectors &amp; readout</h3>
+        <p>Cryogenic testing of superconducting arrays and scalable FPGA/RFSoC readout electronics for large-format MKID cameras.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<h2>Latest News</h2>
-<ul>
-  <li><b>2025-10-30</b> — MKID Durham Group website soon!</li>
-</ul>
+<!-- ===================== PROJECTS ===================== -->
+<section class="home-section home-section--tint">
+  <div class="container-md">
+    <h2 class="home-heading">Our projects</h2>
+    <div class="home-grid home-grid--projects">
+      <a class="home-project" href="{{ '/projects/kidspec/' | relative_url }}">
+        <span class="home-project-tag">Astronomy</span>
+        <h3>KIDSpec</h3>
+        <p>A medium-resolution MKID spectrograph that separates echelle orders on the detector itself, with no cross-disperser.</p>
+        <span class="home-more">Read more &rarr;</span>
+      </a>
+      <a class="home-project" href="{{ '/projects/supersmart/' | relative_url }}">
+        <span class="home-project-tag">Astronomy</span>
+        <h3>SuperSMART</h3>
+        <p>An array of small telescopes fibre-fed to one MKID cryostat for optical and near-infrared time-domain spectrophotometry.</p>
+        <span class="home-more">Read more &rarr;</span>
+      </a>
+      <a class="home-project" href="{{ '/projects/popy/' | relative_url }}">
+        <span class="home-project-tag">Adaptive optics</span>
+        <h3>POPY</h3>
+        <p>A polychromatic pyramid wavefront sensor for extreme adaptive optics and high-contrast exoplanet imaging.</p>
+        <span class="home-more">Read more &rarr;</span>
+      </a>
+      <a class="home-project" href="{{ '/projects/microscopy/' | relative_url }}">
+        <span class="home-project-tag">Life sciences</span>
+        <h3>MKID Microscopy</h3>
+        <p>Single-photon, energy-resolved fluorescence imaging without conventional optical filters.</p>
+        <span class="home-more">Read more &rarr;</span>
+      </a>
+      <a class="home-project" href="{{ '/projects/readout/' | relative_url }}">
+        <span class="home-project-tag">Electronics</span>
+        <h3>H.O.M.E.R</h3>
+        <p>A hybrid, scalable RFSoC-based readout system for large-format optical MKID arrays.</p>
+        <span class="home-more">Read more &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-<!-- Optional: Bluesky news feed -->
-<script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
-<bsky-embed
-  username="mkidgroup.bsky.social"
-  limit="5"
-  link-image="true"
-  load-more="true"
->
-</bsky-embed>
+<!-- ===================== TEAM ===================== -->
+<section class="home-section">
+  <div class="container-md home-team">
+    <h2 class="home-heading">Our team</h2>
+    <p class="home-sub">Astronomers, physicists and engineers working together at the Centre for Advanced Instrumentation.</p>
+    <ul class="home-avatars">
+    {%- for g in site.data.members.groups -%}
+      {%- for p in g.people -%}
+        {%- assign clean = p.name | remove: "Prof. " | remove: "Dr. " -%}
+        {%- assign parts = clean | split: " " %}
+      <li>
+        <a href="{{ '/people/' | relative_url }}#{{ g.id }}" title="{{ p.name }} - {{ p.title }}">
+          <span class="home-avatar">
+            {%- if p.photo -%}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+            {%- else -%}{{ parts.first | slice: 0 }}{% if parts.size > 1 %}{{ parts.last | slice: 0 }}{% endif %}{%- endif -%}
+          </span>
+          <span class="home-avatar-name">{{ p.name }}</span>
+          <span class="home-avatar-role">{{ p.title }}</span>
+        </a>
+      </li>
+      {%- endfor -%}
+    {%- endfor %}
+    </ul>
+    <a class="home-btn home-btn--primary" href="{{ '/people/' | relative_url }}">Meet the whole team</a>
+  </div>
+</section>
 
+<!-- ===================== NEWS ===================== -->
+<section class="home-section home-section--tint">
+  <div class="container-md">
+    <h2 class="home-heading">Latest news</h2>
+    <div class="home-news">
+      <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+      <bsky-embed
+        username="mkidgroup.bsky.social"
+        limit="3"
+        link-image="true"
+        load-more="false"
+      ></bsky-embed>
+      <p class="home-news-more"><a href="https://bsky.app/profile/mkidgroup.bsky.social">Follow us on Bluesky &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== JOIN / CONTACT ===================== -->
+<section class="home-section home-cta">
+  <div class="container-md">
+    <div class="home-cta-inner">
+      <div>
+        <h2>Work with us</h2>
+        <p>We welcome prospective PhD students, postdocs and collaborators interested in superconducting detectors and instrumentation.</p>
+      </div>
+      <div class="home-actions">
+        <a class="home-btn home-btn--light" href="{{ '/members/people/opportunities/' | relative_url }}">Opportunities</a>
+        <a class="home-btn home-btn--outline-light" href="{{ '/contact/' | relative_url }}">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>

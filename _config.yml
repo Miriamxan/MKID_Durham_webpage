@@ -32,11 +32,12 @@ navbar-links:
   CONTACT: "contact"
 
 
-title-img: "/assets/img/LOGO Final.png"
+title-img: "/assets/img/logo-nav.png"
 
 # Extra stylesheets loaded on every page
 site-css:
   - "/assets/css/team.css"
+  - "/assets/css/home.css"
 
 social-network-links:
   email: "mkids@durhamuniversity.onmicrosoft.com"
