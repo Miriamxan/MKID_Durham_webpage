@@ -1,0 +1,233 @@
+/* ---------- Team / People pages ---------- */
+
+.team-intro {
+  font-size: 1.1rem;
+  color: #444;
+  max-width: 46rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.team-photo {
+  margin: 0 0 2.5rem;
+  text-align: center;
+}
+.team-photo img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+.team-photo figcaption {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.team-jump {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.5rem;
+}
+.team-jump a {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #d5dbe5;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: #0047AB;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+.team-jump a:hover {
+  background: #0047AB;
+  border-color: #0047AB;
+  color: #fff;
+}
+
+.member-group {
+  margin-bottom: 3rem;
+  scroll-margin-top: 90px;
+}
+.member-group-heading {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e8ecf2;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 260px));
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.member-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e6e9ef;
+  border-radius: 12px;
+  padding: 1.75rem 1.25rem 1.25rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.member-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 40, 100, 0.10);
+  transform: translateY(-2px);
+}
+
+.member-photo {
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #0047AB, #4f2683);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.member-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.member-initials {
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.member-name {
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+  line-height: 1.3;
+}
+.member-name a {
+  color: #1A1A1A;
+  text-decoration: none;
+}
+.member-name a:hover {
+  color: #0047AB;
+}
+.member-title {
+  font-weight: 600;
+  color: #0047AB;
+  font-size: 0.95rem;
+  margin: 0 0 0.35rem;
+}
+.member-affiliation {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.6rem;
+  line-height: 1.4;
+}
+.member-bio {
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0 0 0.6rem;
+  line-height: 1.5;
+}
+
+.member-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+}
+.member-tags li {
+  background: #eef3fb;
+  color: #003B8E;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+}
+
+.member-links {
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.9rem;
+  font-size: 1.15rem;
+}
+.member-links a {
+  color: #555;
+}
+.member-links a:hover {
+  color: #0047AB;
+}
+
+/* Group leader: one wide horizontal card */
+.member-grid--featured {
+  grid-template-columns: 1fr;
+}
+.member-grid--featured .member-card {
+  flex-direction: row;
+  text-align: left;
+  gap: 1.75rem;
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+}
+.member-grid--featured .member-photo {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 0;
+}
+.member-grid--featured .member-tags,
+.member-grid--featured .member-links {
+  justify-content: flex-start;
+}
+@media (max-width: 576px) {
+  .member-grid--featured .member-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .member-grid--featured .member-tags,
+  .member-grid--featured .member-links {
+    justify-content: center;
+  }
+}
+
+/* Alumni table */
+.alumni-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.alumni-table th,
+.alumni-table td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #e8ecf2;
+  text-align: left;
+}
+.alumni-table th {
+  color: #555;
+  font-weight: 600;
+}
+
+.team-cta {
+  background: #f3f6fb;
+  border-left: 4px solid #0047AB;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-top: 1rem;
+}
+.team-cta h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}

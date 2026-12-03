@@ -1,22 +1,9 @@
 ---
 layout: page
-title: "Postdoctoral Researchers"
+title: Postdoctoral Researchers
 permalink: /members/people/postdocs/
 ---
 
-## Postdoctoral Researchers
+{% include member-group.html ids="postdocs" show_heading=false %}
 
-**Aurélie Magniez**  
-Postdoctoral Research Associate (PDRA)  
-Department of Physics, Centre for Advanced Instrumentation (CfAI), Durham University  
-🔗 [Durham staff profile](https://www.durham.ac.uk/staff/aurelie-magniez/)
-
----
-
-**James Gill-Fleming**  
-Postdoctoral Research Associate (PDRA)  
-Department of Physics, Centre for Advanced Instrumentation (CfAI), Durham University  
-🔗 [Durham staff profile](https://www.durham.ac.uk/staff/james-p-fleming/)  
-🔗 [ORCID](https://orcid.org/0000-0003-3463-0046)  
-🌐 [Personal website](https://linktr.ee/flemingjp)
-
+<p style="text-align:center"><a href="{{ '/people/' | relative_url }}">&larr; Meet the whole team</a></p>
