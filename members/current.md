@@ -27,9 +27,4 @@ permalink: /people/
 
 {% include member-group.html ids="leader,staff,postdocs,phd" %}
 
-<div class="team-cta">
-  <h2>Join us</h2>
-  <p>We are always interested in hearing from motivated students and researchers.
-  See <a href="{{ '/members/people/opportunities/' | relative_url }}">current opportunities</a>
-  or <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</p>
-</div>
+<p class="team-join"><a class="home-btn home-btn--primary" href="{{ '/contact/' | relative_url }}">Join us</a></p>
