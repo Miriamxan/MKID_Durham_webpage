@@ -75,6 +75,10 @@ groups:
         links:
           profile: https://www.durham.ac.uk/staff/jeremi-m-grabas/
 
+      - name: Patrick Lau
+        title: PhD Student
+        affiliation: Centre for Advanced Instrumentation (CfAI), Durham University
+
 # Former members, newest first. Example:
 #  - name: Dr. Jane Doe
 #    role: PhD Student
