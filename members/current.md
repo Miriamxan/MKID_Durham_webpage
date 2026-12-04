@@ -1,7 +1,6 @@
 ---
 layout: page
 title: Our Team
-subtitle: The people behind the MKID Durham Group at the Centre for Advanced Instrumentation, Durham University
 permalink: /people/
 ---
 
@@ -16,12 +15,6 @@ permalink: /people/
   <figcaption>The MKID Durham Group</figcaption>
 </figure>
 {%- endif %}
-
-<p class="team-intro">
-The MKID Durham Group is part of the
-<a href="https://www.durham.ac.uk/research/institutes-and-centres/advanced-instrumentation/">Centre for Advanced Instrumentation (CfAI)</a>.
-We develop and apply <strong>Microwave Kinetic Inductance Detectors (MKIDs)</strong> for next-generation instrumentation in astronomy, microscopy and beyond.
-</p>
 
 <ul class="team-jump">
 {%- for g in site.data.members.groups %}
