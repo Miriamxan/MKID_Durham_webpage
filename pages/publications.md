@@ -45,7 +45,6 @@ permalink: /publications/
 </section>
 {%- endfor %}
 
-<p class="pub-note">For a complete and up-to-date list, see Prof. Kieran O'Brien's <a href="https://scholar.google.com/citations?user=iHJKYjIAAAAJ&hl=en">Google Scholar profile</a>.</p>
 
 <script>
 (function () {
