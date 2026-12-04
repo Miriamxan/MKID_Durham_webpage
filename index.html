@@ -18,7 +18,6 @@ description: The MKID Durham Group develops Microwave Kinetic Inductance Detecto
         </p>
         <div class="home-actions">
           <a class="home-btn home-btn--primary" href="{{ '/projects/' | relative_url }}">Explore our research</a>
-          <a class="home-btn home-btn--ghost" href="{{ '/people/' | relative_url }}">Meet the team</a>
         </div>
       </div>
       <div class="home-hero-logo">
@@ -92,35 +91,8 @@ description: The MKID Durham Group develops Microwave Kinetic Inductance Detecto
   </div>
 </section>
 
-<!-- ===================== TEAM ===================== -->
-<section class="home-section">
-  <div class="container-md home-team">
-    <h2 class="home-heading">Our team</h2>
-    <p class="home-sub">Astronomers, physicists and engineers working together at the Centre for Advanced Instrumentation.</p>
-    <ul class="home-avatars">
-    {%- for g in site.data.members.groups -%}
-      {%- for p in g.people -%}
-        {%- assign clean = p.name | remove: "Prof. " | remove: "Dr. " -%}
-        {%- assign parts = clean | split: " " %}
-      <li>
-        <a href="{{ '/people/' | relative_url }}#{{ g.id }}" title="{{ p.name }} - {{ p.title }}">
-          <span class="home-avatar">
-            {%- if p.photo -%}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
-            {%- else -%}{{ parts.first | slice: 0 }}{% if parts.size > 1 %}{{ parts.last | slice: 0 }}{% endif %}{%- endif -%}
-          </span>
-          <span class="home-avatar-name">{{ p.name }}</span>
-          <span class="home-avatar-role">{{ p.title }}</span>
-        </a>
-      </li>
-      {%- endfor -%}
-    {%- endfor %}
-    </ul>
-    <a class="home-btn home-btn--primary" href="{{ '/people/' | relative_url }}">Meet the whole team</a>
-  </div>
-</section>
-
 <!-- ===================== NEWS ===================== -->
-<section class="home-section home-section--tint">
+<section class="home-section">
   <div class="container-md">
     <h2 class="home-heading">Latest news</h2>
     <div class="home-news">

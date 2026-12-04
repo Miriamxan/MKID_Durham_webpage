@@ -284,3 +284,107 @@
   .home-grid--3 { grid-template-columns: 1fr; }
   .home-cta-inner { flex-direction: column; text-align: center; }
 }
+
+/* ---------- Publications page ---------- */
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.pub-filter {
+  border: 1px solid #d5dbe5;
+  background: #fff;
+  color: #0047AB;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.pub-filter span {
+  display: inline-block;
+  margin-left: 0.3rem;
+  font-size: 0.75rem;
+  background: #eef3fb;
+  color: #003B8E;
+  border-radius: 999px;
+  padding: 0 0.45rem;
+}
+.pub-filter:hover,
+.pub-filter.is-active {
+  background: #0047AB;
+  border-color: #0047AB;
+  color: #fff;
+}
+.pub-filter.is-active span,
+.pub-filter:hover span {
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+}
+.pub-note {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+.pub-year {
+  margin-top: 2rem;
+}
+.pub-year-heading {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #5b2a86;
+  border-bottom: 2px solid #e8ecf2;
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+.pub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pub-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+.pub-badge {
+  flex: 0 0 92px;
+  align-self: flex-start;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+  margin-top: 0.2rem;
+}
+.pub-badge--journal { background: #e7effb; color: #003B8E; }
+.pub-badge--conference { background: #f1eaf8; color: #5b2a86; }
+.pub-badge--thesis { background: #e9f6ef; color: #1d6b45; }
+.pub-title {
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.4;
+  color: #1A1A1A !important;
+}
+.pub-title:hover { color: #0047AB !important; }
+.pub-authors {
+  font-size: 0.9rem;
+  color: #444;
+  margin-top: 0.2rem;
+}
+.pub-authors b { color: #1A1A1A; }
+.pub-venue {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.15rem;
+}
+@media (max-width: 576px) {
+  .pub-item { flex-direction: column; gap: 0.4rem; }
+  .pub-badge { flex-basis: auto; }
+}

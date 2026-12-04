@@ -1,0 +1,205 @@
+# ------------------------------------------------------------------
+# MKID Durham Group - publications
+#
+# The Publications page is built from this list. To add a paper, copy
+# one entry and edit it. Newest first is easiest, but the page sorts
+# by year anyway.
+#
+#   type:    journal | conference | thesis
+#   title:   Paper title
+#   authors: Author list. Wrap group members in <b>...</b>
+#   venue:   Journal / proceedings, volume, pages
+#   year:    Year
+#   doi:     DOI without https://doi.org/   (optional)
+#   url:     Any other link, e.g. arXiv     (optional, used if no DOI)
+# ------------------------------------------------------------------
+
+# ======================= Journal articles =======================
+
+- type: journal
+  year: 2026
+  title: Polychromatic pyramid wavefront sensor with MKID technology for high contrast imaging
+  authors: <b>A. Magniez</b>, C. Z. Bond, P. Wizinowich, T. Morris, <b>K. O'Brien</b>
+  venue: RAS Techniques and Instruments, 5, rzaf064
+  doi: 10.1093/rasti/rzaf064
+
+- type: journal
+  year: 2023
+  title: "KSIM: simulating KIDSpec, a Microwave Kinetic Inductance Detector spectrograph for the optical/NIR"
+  authors: V. B. Hofmann, <b>K. O'Brien</b>
+  venue: RAS Techniques and Instruments, 2(1), 278-292
+  doi: 10.1093/rasti/rzad018
+
+- type: journal
+  year: 2020
+  title: "KIDSpec: An MKID-Based Medium-Resolution, Integral Field Spectrograph"
+  authors: <b>K. O'Brien</b>
+  venue: Journal of Low Temperature Physics, 199(1-2), 537-546
+  doi: 10.1007/s10909-020-02347-z
+
+- type: journal
+  year: 2020
+  title: First Principle Simulator of a Stochastically Varying Image Plane for Photon-counting High Contrast Applications
+  authors: R. H. Dodkins, K. K. Davis, B. Lewis, S. Mahashabde, B. A. Mazin, I. A. Lipartito, N. Fruitwala, <b>K. O'Brien</b>, N. Thatte
+  venue: Publications of the Astronomical Society of the Pacific, 132(1016), 104503
+  doi: 10.1088/1538-3873/aba9e4
+
+- type: journal
+  year: 2018
+  title: MKID digital readout tuning with deep learning
+  authors: R. Dodkins, S. Mahashabde, <b>K. O'Brien</b>, N. Thatte, N. Fruitwala, A. Walter, S. Meeker, P. Szypryt, B. Mazin
+  venue: Astronomy and Computing, 23, 60-71
+  doi: 10.1016/j.ascom.2018.03.001
+
+- type: journal
+  year: 2015
+  title: "The ARCONS Pipeline: Data Reduction for MKID Arrays"
+  authors: J. van Eyken, M. Strader, A. Walter, S. Meeker, P. Szypryt, C. Stoughton, <b>K. O'Brien</b>, D. Marsden, N. Rice, Y. Lin, B. Mazin
+  venue: The Astrophysical Journal Supplement Series, 219, 14
+
+- type: journal
+  year: 2014
+  title: Direct detection of SDSS J0926+3624 orbital expansion with ARCONS
+  authors: P. Szypryt, G. Duggan, B. Mazin, S. Meeker, M. Strader, J. van Eyken, D. Marsden, <b>K. O'Brien</b>, A. Walter, G. Ulbricht, T. Prince, C. Stoughton, B. Bumble
+  venue: Monthly Notices of the Royal Astronomical Society, 439(3), 2765-2770
+  doi: 10.1093/mnras/stu137
+
+- type: journal
+  year: 2013
+  title: "ARCONS: A 2024 Pixel Optical through Near-IR Cryogenic Imaging Spectrophotometer"
+  authors: B. Mazin, S. Meeker, M. Strader, P. Szypryt, D. Marsden, J. van Eyken, G. Duggan, A. Walter, G. Ulbricht, M. Johnson, B. Bumble, <b>K. O'Brien</b>, C. Stoughton
+  venue: Publications of the Astronomical Society of the Pacific, 125
+
+- type: journal
+  year: 2013
+  title: Excess Optical Enhancement Observed with ARCONS for Early Crab Giant Pulses
+  authors: M. Strader, M. Johnson, B. Mazin, G. Spiro Jaeger, C. Gwinn, S. Meeker, P. Szypryt, J. van Eyken, D. Marsden, <b>K. O'Brien</b>, A. Walter, G. Ulbricht, C. Stoughton, B. Bumble
+  venue: The Astrophysical Journal, 779
+
+- type: journal
+  year: 2013
+  title: "Giga-z: A 100,000 Object Superconducting Spectrophotometer for LSST Follow-up"
+  authors: D. W. Marsden, B. A. Mazin, <b>K. O'Brien</b>, C. Hirata
+  venue: The Astrophysical Journal Supplement Series, 208
+
+- type: journal
+  year: 2012
+  title: A readout for large arrays of microwave kinetic inductance detectors
+  authors: S. McHugh, B. A. Mazin, B. Serfass, S. Meeker, <b>K. O'Brien</b>, R. Duan, R. Raffanti, D. Werthimer
+  venue: Review of Scientific Instruments, 83
+
+- type: journal
+  year: 2012
+  title: A superconducting focal plane array for ultraviolet, optical, and near-infrared astrophysics
+  authors: B. A. Mazin, B. Bumble, S. R. Meeker, <b>K. O'Brien</b>, S. McHugh, E. Langman
+  venue: Optics Express, 20, 1503
+
+# ===================== Conference papers =====================
+
+- type: conference
+  year: 2024
+  title: A polychromatic pyramid wavefront sensor with MKID technology for extreme adaptive optics
+  authors: <b>A. Magniez</b>, L. Bardou, C. Z. Bond, D. Barr, M. Escriche, <b>D. Geng</b>, T. J. Morris, <b>K. O'Brien</b>, N. Schwartz, P. J. de Visser
+  venue: Proc. SPIE 13097, Adaptive Optics Systems IX, 130971U
+  doi: 10.1117/12.3020052
+
+- type: conference
+  year: 2022
+  title: What could KIDSpec, a new MKID spectrograph, do on the ELT?
+  authors: V. B. Hofmann, <b>K. O'Brien</b>, <b>D. Geng</b>
+  venue: Proc. SPIE 12184, Ground-based and Airborne Instrumentation for Astronomy IX, 1218419
+  doi: 10.1117/12.2628889
+
+- type: conference
+  year: 2022
+  title: MKID, an energy sensitive superconducting detector for the next generation of XAO
+  authors: <b>A. Magniez</b>, L. Bardou, T. Morris, <b>K. O'Brien</b>
+  venue: Proc. SPIE 12185, Adaptive Optics Systems VIII, 121852M
+  doi: 10.1117/12.2627026
+
+- type: conference
+  year: 2019
+  title: Optical and Near-IR Microwave Kinetic Inductance Detectors (MKIDs) in the 2020s
+  authors: B. A. Mazin et al. (incl. <b>K. O'Brien</b>)
+  venue: Astro2020 Decadal Survey, APC White Paper
+  url: https://arxiv.org/abs/1908.02775
+
+- type: conference
+  year: 2016
+  title: A microwave kinetic inductance detector for the DAG telescope
+  authors: T. Güver, B. A. Mazin, <b>K. O'Brien</b>, B. Kay, S. Alis, F. K. Yelkenci, C. Yesilyaprak, S. K. Yerli, A. Erol, O. Keskin
+  venue: Proc. SPIE 9915, 99152P
+
+- type: conference
+  year: 2015
+  title: Science with KRAKENS
+  authors: B. A. Mazin, G. Becker, K. France, W. Fraser, D. A. Howell, T. Jones, S. Meeker, <b>K. O'Brien</b>, J. X. Prochaska, B. Siana, M. Strader, P. Szypryt, S. P. Tendulkar, T. Treu, G. Vasisht
+
+- type: conference
+  year: 2014
+  title: "KIDSpec: an MKID based medium resolution integral field spectrograph"
+  authors: <b>K. O'Brien</b>, N. Thatte, B. Mazin
+  venue: Proc. SPIE
+
+- type: conference
+  year: 2013
+  title: Preliminary Results from the Array Camera for Optical to Near-IR Spectrophotometry (ARCONS)
+  authors: B. A. Mazin, <b>K. O'Brien</b>, B. Bumble, M. Strader, S. Meeker, C. Stoughton, D. Marsden, A. Walter, P. Szypryt, G. Ulbricht
+
+- type: conference
+  year: 2012
+  title: First Optical Observations with Microwave Kinetic Inductance Detectors
+  authors: S. Meeker, B. Mazin, <b>K. O'Brien</b>, S. McHugh, B. Bumble, E. Langman, M. Navaroli
+
+- type: conference
+  year: 2012
+  title: "ARCONS: a Highly Multiplexed Superconducting UV-to-Near-IR Camera"
+  authors: <b>K. O'Brien</b>, B. Mazin, S. McHugh, S. Meeker, B. Bumble
+  venue: ASP Conference Series, 385-388
+
+- type: conference
+  year: 2012
+  title: "ARCONS: a 1024 pixel superconducting integral field spectrograph"
+  authors: <b>K. O'Brien</b>, B. Mazin, S. McHugh, S. Meeker, D. Marsden, B. Bumble
+  venue: Proc. SPIE
+
+- type: conference
+  year: 2012
+  title: Optical lumped element microwave kinetic inductance detectors
+  authors: D. Marsden, B. A. Mazin, B. Bumble, S. Meeker, <b>K. O'Brien</b>, S. McHugh, M. Strader, E. Langman
+  venue: Proc. SPIE
+
+- type: conference
+  year: 2012
+  title: "SuperMOS: a new class of low resolution multiobject spectrographs"
+  authors: B. A. Mazin, D. Marsden, <b>K. O'Brien</b>
+  venue: Proc. SPIE
+
+- type: conference
+  year: 2010
+  title: "ARCONS: a highly multiplexed superconducting optical to near-IR camera"
+  authors: B. A. Mazin, <b>K. O'Brien</b>, S. McHugh, B. Bumble, D. Moore, S. Golwala, J. Zmuidzinas
+  venue: Proc. SPIE
+
+# ========================= PhD theses =========================
+
+- type: thesis
+  year: 2024
+  title: Polychromatic measurement of the wavefront for high-contrast imaging with an MKID-based Pyramid Wavefront Sensor
+  authors: <b>A. Magniez</b>
+  venue: PhD thesis, Durham University
+  url: https://etheses.durham.ac.uk/id/eprint/15462/
+
+- type: thesis
+  year: 2024
+  title: Design and Simulation of a Microwave Kinetic Inductance Detector Spectrograph for Astronomy
+  authors: V. B. Hofmann
+  venue: PhD thesis, Durham University
+  url: https://etheses.durham.ac.uk/id/eprint/15601/
+
+- type: thesis
+  year: 2023
+  title: MKID Microscopes
+  authors: B. Shaw
+  venue: PhD thesis, Durham University
+  url: https://etheses.durham.ac.uk/id/eprint/16249/

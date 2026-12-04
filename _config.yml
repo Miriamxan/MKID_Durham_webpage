@@ -21,13 +21,8 @@ navbar-links:
     - "POPY": "projects/popy"
     - "H.O.M.E.R": "projects/readout"
     - "SUPERSMART": "projects/supersmart"
-  PEOPLE:
-    - "Our Team": "people"
-    - "Group Leader": "members/people"
-    - "Postdocs": "members/people/postdocs"
-    - "PhD Students": "members/people/phd"
-    - "Former Members": "people/alumni"
-    - "Opportunities": "members/people/opportunities"
+  PEOPLE: "people"
+  PUBLICATIONS: "publications"
   NEWS: "news"
   CONTACT: "contact"
 
