@@ -51,9 +51,9 @@ share-links-active:
 
 keywords: "MKID, spectroscopy, Durham, CfAI, detector, KIDSpec, superconducting, astronomy"
 
-navbar-col: "#F3F4F6"
-navbar-text-col: "#202020"
-navbar-border-col: "#DDDDDD"
+navbar-col: "#68246D"
+navbar-text-col: "#FFFFFF"
+navbar-border-col: "#4F1A53"
 page-col: "#FFFFFF"
 text-col: "#1A1A1A"
 link-col: "#0047AB"
