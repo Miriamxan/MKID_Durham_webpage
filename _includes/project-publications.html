@@ -1,0 +1,34 @@
+{%- comment -%}
+  Publications for one project, taken from _data/publications.yml
+  (entries whose "projects" list contains the given id).
+  Usage: {% include project-publications.html project="kidspec" %}
+  Nothing is shown if the project has no tagged publications.
+{%- endcomment -%}
+{%- assign pid = include.project -%}
+{%- assign proj_pubs = site.data.publications | where_exp: "p", "p.projects contains pid" -%}
+{%- assign proj_pubs = proj_pubs | sort: "year" | reverse -%}
+{%- if proj_pubs.size > 0 %}
+<section class="project-pubs">
+  <h2 id="publications">Publications</h2>
+  <ol class="pub-list">
+  {%- for p in proj_pubs %}
+    {%- if p.doi -%}
+      {%- capture link -%}https://doi.org/{{ p.doi }}{%- endcapture -%}
+    {%- elsif p.url -%}
+      {%- assign link = p.url -%}
+    {%- else -%}
+      {%- capture link -%}https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22{%- endcapture -%}
+    {%- endif %}
+    <li class="pub-item" data-type="{{ p.type }}">
+      <span class="pub-badge pub-badge--{{ p.type }}">{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% when "thesis" %}Thesis{% endcase %}</span>
+      <div class="pub-body">
+        <a class="pub-title" href="{{ link }}">{{ p.title }}</a>
+        <div class="pub-authors">{{ p.authors }}</div>
+        <div class="pub-venue">{% if p.venue %}<em>{{ p.venue }}</em> &middot; {% endif %}{{ p.year }}{% if p.doi %} &middot; <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}</div>
+      </div>
+    </li>
+  {%- endfor %}
+  </ol>
+  <p class="project-pubs-more"><a href="{{ '/publications/' | relative_url }}">All group publications &rarr;</a></p>
+</section>
+{%- endif %}

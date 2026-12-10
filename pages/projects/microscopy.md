@@ -71,6 +71,5 @@ Future developments will focus on:
 - real-time spectral imaging  
 - applications to live biological systems  
 
----
 
-
+{% include project-publications.html project="microscopy" %}

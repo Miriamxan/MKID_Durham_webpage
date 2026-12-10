@@ -18,5 +18,5 @@ The detection of Bowen-blend fluorescence lines, first demonstrated by Steeghs e
 
 The high throughput and exceptional temporal resolution of KIDSpec would enable similar measurements for a much larger population of systems. In particular, KIDSpec offers access to short-period and ultra-compact binaries, which are believed to be progenitors of future gravitational-wave sources. By combining broadband spectroscopy with microsecond time resolution, KIDSpec opens a new observational parameter space for time-domain astrophysics.
 
----
 
+{% include project-publications.html project="kidspec" %}

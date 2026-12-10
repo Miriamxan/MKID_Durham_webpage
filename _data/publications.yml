@@ -12,20 +12,24 @@
 #   year:    Year
 #   doi:     DOI without https://doi.org/   (optional)
 #   url:     Any other link, e.g. arXiv     (optional, used if no DOI)
+#   projects: [kidspec, popy, microscopy, readout, supersmart]
+#            Shows the paper under 'Publications' on those project pages
 # ------------------------------------------------------------------
 
 # ======================= Journal articles =======================
 
 - type: journal
   year: 2026
-  title: Polychromatic pyramid wavefront sensor with MKID technology for high contrast imaging
+  title: Polychromatic pyramid wavefront sensor with MKID technology for high-contrast imaging
+  projects: [popy]
   authors: <b>A. Magniez</b>, C. Z. Bond, P. Wizinowich, T. Morris, <b>K. O'Brien</b>
-  venue: RAS Techniques and Instruments, 5, rzaf064
+  venue: RAS Techniques and Instruments, 5, 1-16
   doi: 10.1093/rasti/rzaf064
 
 - type: journal
   year: 2023
   title: "KSIM: simulating KIDSpec, a Microwave Kinetic Inductance Detector spectrograph for the optical/NIR"
+  projects: [kidspec]
   authors: V. B. Hofmann, <b>K. O'Brien</b>
   venue: RAS Techniques and Instruments, 2(1), 278-292
   doi: 10.1093/rasti/rzad018
@@ -33,6 +37,7 @@
 - type: journal
   year: 2020
   title: "KIDSpec: An MKID-Based Medium-Resolution, Integral Field Spectrograph"
+  projects: [kidspec]
   authors: <b>K. O'Brien</b>
   venue: Journal of Low Temperature Physics, 199(1-2), 537-546
   doi: 10.1007/s10909-020-02347-z
@@ -47,6 +52,7 @@
 - type: journal
   year: 2018
   title: MKID digital readout tuning with deep learning
+  projects: [readout]
   authors: R. Dodkins, S. Mahashabde, <b>K. O'Brien</b>, N. Thatte, N. Fruitwala, A. Walter, S. Meeker, P. Szypryt, B. Mazin
   venue: Astronomy and Computing, 23, 60-71
   doi: 10.1016/j.ascom.2018.03.001
@@ -85,6 +91,7 @@
 - type: journal
   year: 2012
   title: A readout for large arrays of microwave kinetic inductance detectors
+  projects: [readout]
   authors: S. McHugh, B. A. Mazin, B. Serfass, S. Meeker, <b>K. O'Brien</b>, R. Duan, R. Raffanti, D. Werthimer
   venue: Review of Scientific Instruments, 83
 
@@ -99,6 +106,7 @@
 - type: conference
   year: 2024
   title: A polychromatic pyramid wavefront sensor with MKID technology for extreme adaptive optics
+  projects: [popy]
   authors: <b>A. Magniez</b>, L. Bardou, C. Z. Bond, D. Barr, M. Escriche, <b>D. Geng</b>, T. J. Morris, <b>K. O'Brien</b>, N. Schwartz, P. J. de Visser
   venue: Proc. SPIE 13097, Adaptive Optics Systems IX, 130971U
   doi: 10.1117/12.3020052
@@ -106,13 +114,15 @@
 - type: conference
   year: 2022
   title: What could KIDSpec, a new MKID spectrograph, do on the ELT?
+  projects: [kidspec]
   authors: V. B. Hofmann, <b>K. O'Brien</b>, <b>D. Geng</b>
   venue: Proc. SPIE 12184, Ground-based and Airborne Instrumentation for Astronomy IX, 1218419
   doi: 10.1117/12.2628889
 
 - type: conference
   year: 2022
-  title: MKID, an energy sensitive superconducting detector for the next generation of XAO
+  title: "MKID: an energy sensitive superconducting detector for the next generation of XAO systems"
+  projects: [popy]
   authors: <b>A. Magniez</b>, L. Bardou, T. Morris, <b>K. O'Brien</b>
   venue: Proc. SPIE 12185, Adaptive Optics Systems VIII, 121852M
   doi: 10.1117/12.2627026
@@ -138,6 +148,7 @@
 - type: conference
   year: 2014
   title: "KIDSpec: an MKID based medium resolution integral field spectrograph"
+  projects: [kidspec]
   authors: <b>K. O'Brien</b>, N. Thatte, B. Mazin
   venue: Proc. SPIE
 
@@ -186,6 +197,7 @@
 - type: thesis
   year: 2024
   title: Polychromatic measurement of the wavefront for high-contrast imaging with an MKID-based Pyramid Wavefront Sensor
+  projects: [popy]
   authors: <b>A. Magniez</b>
   venue: PhD thesis, Durham University
   url: https://etheses.durham.ac.uk/id/eprint/15462/
@@ -193,6 +205,7 @@
 - type: thesis
   year: 2024
   title: Design and Simulation of a Microwave Kinetic Inductance Detector Spectrograph for Astronomy
+  projects: [kidspec]
   authors: V. B. Hofmann
   venue: PhD thesis, Durham University
   url: https://etheses.durham.ac.uk/id/eprint/15601/
@@ -200,6 +213,7 @@
 - type: thesis
   year: 2023
   title: MKID Microscopes
+  projects: [microscopy]
   authors: B. Shaw
   venue: PhD thesis, Durham University
   url: https://etheses.durham.ac.uk/id/eprint/16249/

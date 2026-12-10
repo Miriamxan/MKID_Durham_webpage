@@ -69,27 +69,4 @@ POPY is designed to demonstrate how MKID-enabled polychromatic sensing can:
 
 This approach is highly relevant for **future extremely large telescopes**, where achieving the required contrast for direct exoplanet detection will depend critically on next-generation wavefront sensing techniques.
 
----
-
-## Publications
-
-- **Magniez et al.**,  
-  *A polychromatic pyramid wavefront sensor with MKID technology for extreme adaptive optics*,  
-  in *Adaptive Optics Systems IX*, D. Schmidt, E. Vernet, and K. J. Jackson (eds.),  
-  SPIE, Yokohama, Japan, Aug. 2024, p. 67.  
-  doi: **10.1117/12.3020052**
-
-- **Magniez, Bardou, Morris & O’Brien**,  
-  *MKID: an energy sensitive superconducting detector for the next generation of XAO systems*,  
-  in *Adaptive Optics Systems VIII*, D. Schmidt, L. Schreiber, and E. Vernet (eds.),  
-  SPIE, Montréal, Canada, Aug. 2022, p. 94.  
-  doi: **10.1117/12.2627026**
-
-- **Magniez, A.**, Bond, C. Z., Wizinowich, P., Morris, T., & O’Brien, K.,  
-  *Polychromatic pyramid wavefront sensor with MKID technology for high-contrast imaging*,  
-  **Royal Astronomical Society Techniques and Instruments (RASTI)**,  
-  5, 1–16 (2026).  
-  Advance Access publication: 5 January 2026.  
-  doi: **10.1093/rasti/rzaf064**
-
-
+{% include project-publications.html project="popy" %}

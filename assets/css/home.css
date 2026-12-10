@@ -393,3 +393,17 @@
   text-align: center;
   margin: 2rem 0 0;
 }
+
+/* Publications at the end of project pages */
+.project-pubs {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e8ecf2;
+}
+.project-pubs h2 {
+  margin-top: 0;
+}
+.project-pubs-more {
+  margin-top: 1rem;
+  font-weight: 600;
+}

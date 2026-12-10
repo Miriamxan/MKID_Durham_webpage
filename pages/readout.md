@@ -64,3 +64,5 @@ This development path will enable support for future MKID arrays operating at th
 - [KIDSpec](/projects/kidspec/)
 - [POPY](/projects/popy/)
 - [MKID CGI](/projects/mkid_cgi/)
+
+{% include project-publications.html project="readout" %}

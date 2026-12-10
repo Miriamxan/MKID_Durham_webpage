@@ -21,5 +21,5 @@ By leveraging the favourable cost-to-aperture ratio of modern robotic telescopes
 
 Current work focuses on refining the instrument architecture, exploring possible array configurations, and performing simulations of key science cases that highlight the unique capabilities enabled by the SuperSMART approach.
 
----
 
+{% include project-publications.html project="supersmart" %}
