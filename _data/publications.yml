@@ -105,6 +105,14 @@
 
 - type: conference
   year: 2026
+  title: "SuperSMART: the superconducting spectrograph for medium resolution in an ARray of telescopes"
+  projects: [supersmart]
+  authors: <b>K. O'Brien</b>, <b>M. K. Dağ</b>
+  venue: Proc. SPIE 14149, Ground-based and Airborne Instrumentation for Astronomy XI, 141492F
+  url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14149.toc
+
+- type: conference
+  year: 2026
   title: "KIDSpec: a photon-counting spectrograph for time-domain astronomy"
   projects: [kidspec]
   authors: <b>M. K. Dağ</b>, <b>K. O'Brien</b>, S. Scaringi, <b>J. Gill-Fleming</b>, <b>I. Crossley</b>
