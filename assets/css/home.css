@@ -433,3 +433,16 @@
   border-radius: 50%;
   padding: 3px;
 }
+
+/* Larger menu labels */
+.navbar-custom .nav-link,
+.navbar-custom .dropdown-item {
+  font-size: 0.95rem !important;
+  letter-spacing: 0.06rem;
+}
+@media (min-width: 1200px) {
+  .navbar-custom .nav-link,
+  .navbar-custom .dropdown-item {
+    font-size: 1rem !important;
+  }
+}
