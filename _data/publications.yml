@@ -117,7 +117,7 @@
   projects: [kidspec]
   authors: <b>M. K. Dağ</b>, <b>K. O'Brien</b>, S. Scaringi, <b>J. Gill-Fleming</b>, <b>I. Crossley</b>
   venue: Proc. SPIE 14149, Ground-based and Airborne Instrumentation for Astronomy XI, 141492G
-  url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14149.toc
+  doi: 10.1117/12.3104736
 
 - type: conference
   year: 2024
