@@ -104,6 +104,14 @@
 # ===================== Conference papers =====================
 
 - type: conference
+  year: 2026
+  title: "KIDSpec: a photon-counting spectrograph for time-domain astronomy"
+  projects: [kidspec]
+  authors: <b>M. K. Dağ</b>, <b>K. O'Brien</b>, S. Scaringi, <b>J. Gill-Fleming</b>, <b>I. Crossley</b>
+  venue: Proc. SPIE 14149, Ground-based and Airborne Instrumentation for Astronomy XI, 141492G
+  url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14149.toc
+
+- type: conference
   year: 2024
   title: A polychromatic pyramid wavefront sensor with MKID technology for extreme adaptive optics
   projects: [popy]
