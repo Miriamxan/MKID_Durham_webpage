@@ -17,7 +17,6 @@ permalink: /publications/
   <button type="button" class="pub-filter" data-filter="thesis">PhD theses <span>{{ n_thesis }}</span></button>
 </div>
 
-<p class="pub-note">Group members are shown in <b>bold</b>.</p>
 
 {%- assign by_year = pubs | group_by: "year" -%}
 {%- for y in by_year %}
