@@ -26,7 +26,7 @@
 }
 
 .home-hero {
-  padding: 9rem 0 6rem;
+  padding: 7.5rem 0 2.5rem;
   /* faint Ogden Centre + Durham Cathedral skyline, Durham purple */
   background: #fff url("../img/hero-skyline.png") center bottom / max(100%, 1000px) auto no-repeat;
   border-bottom: 1px solid #eceef3;
@@ -45,7 +45,7 @@
 }
 .home-hero-logo img {
   width: 100%;
-  max-width: 380px;
+  max-width: 270px;
   height: auto;
 }
 .home-eyebrow {
@@ -274,9 +274,9 @@
 }
 
 @media (max-width: 991px) {
-  .home-hero { padding: 7rem 0 3.5rem; }
+  .home-hero { padding: 6rem 0 2rem; }
   .home-hero-inner { flex-direction: column-reverse; text-align: center; gap: 1.5rem; }
-  .home-hero-logo img { max-width: 220px; }
+  .home-hero-logo img { max-width: 180px; }
   .home-hero h1 { font-size: 2.3rem; }
   .home-actions { justify-content: center; }
   .home-grid--3 { grid-template-columns: 1fr; }
