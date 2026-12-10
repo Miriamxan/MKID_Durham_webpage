@@ -388,3 +388,8 @@
   .pub-item { flex-direction: column; gap: 0.4rem; }
   .pub-badge { flex-basis: auto; }
 }
+
+.home-more-wrap {
+  text-align: center;
+  margin: 2rem 0 0;
+}
