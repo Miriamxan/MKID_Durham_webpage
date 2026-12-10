@@ -26,11 +26,9 @@
 }
 
 .home-hero {
-  padding: 9rem 0 5rem;
-  background:
-    radial-gradient(ellipse at 85% 30%, rgba(91, 42, 134, 0.10), transparent 60%),
-    radial-gradient(ellipse at 10% 90%, rgba(0, 71, 171, 0.08), transparent 55%),
-    linear-gradient(180deg, #fbfaff 0%, #ffffff 100%);
+  padding: 9rem 0 6rem;
+  /* faint Ogden Centre + Durham Cathedral skyline, Durham purple */
+  background: #fff url("../img/hero-skyline.png") center bottom / max(100%, 1000px) auto no-repeat;
   border-bottom: 1px solid #eceef3;
 }
 .home-hero-inner {
