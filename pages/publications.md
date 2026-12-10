@@ -1,7 +1,6 @@
 ---
 layout: page
 title: Publications
-subtitle: MKID-related journal articles, conference papers and theses by members of the group
 permalink: /publications/
 ---
 
