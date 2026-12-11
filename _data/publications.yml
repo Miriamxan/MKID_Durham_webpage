@@ -105,13 +105,6 @@
 
 - type: conference
   year: 2026
-  title: Machine learning applications for real-time photon detection in MKIDs
-  projects: [readout]
-  authors: <b>M. K. Dağ</b> et al.
-  venue: Proc. SPIE 14155, Software and Cyberinfrastructure for Astronomy IX, 141550H
-
-- type: conference
-  year: 2026
   title: "SuperSMART: the superconducting spectrograph for medium resolution in an ARray of telescopes"
   projects: [supersmart]
   authors: <b>K. O'Brien</b>, <b>M. K. Dağ</b>
