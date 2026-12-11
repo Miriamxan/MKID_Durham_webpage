@@ -20,4 +20,3 @@ description: "News from the MKID Durham Group at the Centre for Advanced Instrum
 {%- endfor %}
 </div>
 
-<p class="news-follow">For shorter updates, follow us on <a href="https://bsky.app/profile/mkidgroup.bsky.social">Bluesky</a>.</p>
