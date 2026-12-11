@@ -494,3 +494,11 @@
 .post-heading .post-meta {
   display: none;
 }
+
+/* Project cards in soft tints of the logo colours */
+.home-grid--projects .home-project { border-top-width: 4px; }
+.home-grid--projects .home-project:nth-child(5n+1) { background: #EEF2FB; border-color: #D6E0F5; border-top-color: #6A86D1; }
+.home-grid--projects .home-project:nth-child(5n+2) { background: #F3EEF9; border-color: #E2D7F0; border-top-color: #8F70C2; }
+.home-grid--projects .home-project:nth-child(5n+3) { background: #EDF6F0; border-color: #D3E9DA; border-top-color: #5AA474; }
+.home-grid--projects .home-project:nth-child(5n+4) { background: #FBF7E6; border-color: #EFE6C2; border-top-color: #D2AF45; }
+.home-grid--projects .home-project:nth-child(5n+5) { background: #FAEFEF; border-color: #F0D6D6; border-top-color: #CF6B6B; }
