@@ -1,7 +1,6 @@
 ---
 layout: post
 title: MKID Durham Group at SPIE Astronomical Telescopes + Instrumentation 2026
-tags: [conference, SPIE, KIDSpec, SuperSMART, POPY]
 thumbnail-img: /assets/img/news/spie2026-kidspec.jpg
 description: "Talks and posters by the MKID Durham Group at SPIE Astronomical Telescopes + Instrumentation 2026 in Copenhagen."
 comments: false
