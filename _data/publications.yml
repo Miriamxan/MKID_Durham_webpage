@@ -105,6 +105,13 @@
 
 - type: conference
   year: 2026
+  title: Development of dual feedline MKID readout based on the RFSoC 4x2 board
+  projects: [readout]
+  authors: <b>D. Geng</b>, <b>K. O'Brien</b>, D. Barr, J. Connolly, T. N. Davies, S. Dimoudi, <b>J. Gill-Fleming</b>, <b>A. Magniez</b>
+  venue: Proc. SPIE 14157, X-Ray, Optical, and Infrared Detectors for Astronomy XII (poster)
+
+- type: conference
+  year: 2026
   title: "SuperSMART: the superconducting spectrograph for medium resolution in an ARray of telescopes"
   projects: [supersmart]
   authors: <b>K. O'Brien</b>, <b>M. K. Dağ</b>
@@ -126,6 +133,14 @@
   authors: <b>A. Magniez</b>, L. Bardou, C. Z. Bond, D. Barr, M. Escriche, <b>D. Geng</b>, T. J. Morris, <b>K. O'Brien</b>, N. Schwartz, P. J. de Visser
   venue: Proc. SPIE 13097, Adaptive Optics Systems IX, 130971U
   doi: 10.1117/12.3020052
+
+- type: conference
+  year: 2022
+  title: MKIDS readout implementation with RFSOC
+  projects: [readout]
+  authors: <b>D. Geng</b>, <b>K. O'Brien</b>, T. Morris, <b>A. Magniez</b>, V. B. Hofmann, B. J. Shaw
+  venue: Proc. SPIE 12191, X-Ray, Optical, and Infrared Detectors for Astronomy X, 1219110
+  doi: 10.1117/12.2630814
 
 - type: conference
   year: 2022
