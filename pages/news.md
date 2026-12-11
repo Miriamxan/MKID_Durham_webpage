@@ -1,16 +1,22 @@
 ---
 layout: page
-title: "News"
+title: News
 permalink: /news/
 ---
 
-Follow our updates on:
+<div class="news-list">
+{%- for post in site.posts %}
+  <a class="news-card" href="{{ post.url | relative_url }}">
+    {%- if post.thumbnail-img %}
+    <img src="{{ post.thumbnail-img | relative_url }}" alt="" loading="lazy">
+    {%- endif %}
+    <div class="news-card-body">
+      <span class="news-date">{{ post.date | date: "%-d %B %Y" }}</span>
+      <h2>{{ post.title }}</h2>
+      {%- if post.subtitle %}<p>{{ post.subtitle }}</p>{% endif %}
+    </div>
+  </a>
+{%- endfor %}
+</div>
 
-- [Twitter](https://twitter.com/YourHandle)
-- [LinkedIn](https://linkedin.com/in/YourHandle)
-- [Instagram](https://instagram.com/YourHandle)
-
-<blockquote class="twitter-tweet">
-<a class="twitter-timeline" href="https://twitter.com/YourHandle">Tweets by MKID Durham</a>
-</blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<p class="news-follow">For shorter updates, follow us on <a href="https://bsky.app/profile/mkidgroup.bsky.social">Bluesky</a>.</p>

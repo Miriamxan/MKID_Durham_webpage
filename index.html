@@ -55,6 +55,18 @@ description: The MKID Durham Group builds new scientific instruments around Micr
   <div class="container-md">
     <h2 class="home-heading">Latest news</h2>
     <div class="home-news">
+      {%- assign latest = site.posts | first -%}
+      {%- if latest %}
+      <a class="news-card" href="{{ latest.url | relative_url }}">
+        {%- if latest.thumbnail-img %}<img src="{{ latest.thumbnail-img | relative_url }}" alt="" loading="lazy">{% endif %}
+        <div class="news-card-body">
+          <span class="news-date">{{ latest.date | date: "%-d %B %Y" }}</span>
+          <h3>{{ latest.title }}</h3>
+          {%- if latest.subtitle %}<p>{{ latest.subtitle }}</p>{% endif %}
+        </div>
+      </a>
+      <p class="home-news-more"><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
+      {%- endif %}
       <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
       <bsky-embed
         username="mkidgroup.bsky.social"
