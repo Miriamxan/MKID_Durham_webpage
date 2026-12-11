@@ -15,7 +15,4 @@ A great week at SPIE Astronomical Telescopes + Instrumentation 2026 in Copenhage
   <figure>
     <img src="{{ '/assets/img/news/spie2026-qcmos.jpg' | relative_url }}" alt="James Gill-Fleming presenting qCMOS single photon counting spectroscopy at SPIE 2026" loading="lazy">
   </figure>
-  <figure>
-    <img src="{{ '/assets/img/news/spie2026-supersmart.jpg' | relative_url }}" alt="A talk by the group at SPIE 2026" loading="lazy">
-  </figure>
 </div>
