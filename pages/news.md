@@ -2,6 +2,7 @@
 layout: page
 title: News
 permalink: /news/
+description: "News from the MKID Durham Group at the Centre for Advanced Instrumentation, Durham University."
 ---
 
 <div class="news-list">

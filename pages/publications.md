@@ -2,6 +2,7 @@
 layout: page
 title: Publications
 permalink: /publications/
+description: "Publications of the MKID Durham Group: journal articles, conference papers and PhD theses."
 ---
 
 {%- assign pubs = site.data.publications | sort: "year" | reverse -%}

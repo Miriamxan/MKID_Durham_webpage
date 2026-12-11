@@ -2,6 +2,7 @@
 layout: page
 title: Our Team
 permalink: /people/
+description: "Members of the MKID Durham Group at the Centre for Advanced Instrumentation, Durham University."
 ---
 
 {%- comment -%}
