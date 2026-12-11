@@ -8,20 +8,17 @@ description: "Talks and a poster by the MKID Durham Group at SPIE Astronomical T
 comments: false
 ---
 
-From 5 to 10 July 2026, members of the MKID Durham Group presented their work at SPIE Astronomical Telescopes + Instrumentation in Copenhagen, Denmark, with seven talks and a poster across five conferences.
+From 5 to 10 July 2026, members of the MKID Durham Group gave seven talks and presented a poster at SPIE Astronomical Telescopes + Instrumentation in Copenhagen, Denmark.
 
 <div class="news-gallery">
   <figure>
     <img src="{{ '/assets/img/news/spie2026-kidspec.jpg' | relative_url }}" alt="Meryem K. Dağ presenting KIDSpec at SPIE 2026" loading="lazy">
-    <figcaption>Meryem K. Dağ presenting KIDSpec</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/img/news/spie2026-qcmos.jpg' | relative_url }}" alt="James Gill-Fleming presenting qCMOS single photon counting spectroscopy at SPIE 2026" loading="lazy">
-    <figcaption>James Gill-Fleming presenting qCMOS single photon counting spectroscopy</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/img/news/spie2026-supersmart.jpg' | relative_url }}" alt="A talk by the group at SPIE 2026" loading="lazy">
-    <figcaption>A talk by the group in Copenhagen</figcaption>
   </figure>
 </div>
 
