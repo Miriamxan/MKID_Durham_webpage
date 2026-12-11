@@ -12,6 +12,3 @@ PhD positions are usually advertised through the [Durham University Department o
 
 ### Postdoctoral positions
 Open positions are advertised on the Durham University jobs website and announced on our [News]({{ '/news/' | relative_url }}) page.
-
-### Get in touch
-For informal enquiries, please contact us through our [contact page]({{ '/contact/' | relative_url }}), including a short CV and a description of your interests.
