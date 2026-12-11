@@ -474,3 +474,14 @@
 .news-speaker { font-weight: 700; color: #68246D; }
 .news-ref { font-size: 0.9rem; color: #555; }
 @media (max-width: 700px) { .news-talk { grid-template-columns: 1fr; } }
+
+.news-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 1.5rem 0 2rem; }
+.news-gallery figure { margin: 0; }
+.news-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.news-gallery figcaption { font-size: 0.85rem; color: #555; margin-top: 0.35rem; line-height: 1.35; }
+@media (max-width: 700px) { .news-gallery { grid-template-columns: 1fr; } }
+.news-list-talks { list-style: none; padding: 0; margin: 0 0 2rem; }
+.news-list-talks li { padding: 0.8rem 0; border-bottom: 1px solid #eceef3; }
+.news-list-talks li > strong { display: block; font-size: 1.05rem; line-height: 1.4; }
+.news-list-talks .news-speaker { display: block; margin-top: 0.15rem; }
+.news-list-talks .news-ref { display: block; font-size: 0.9rem; color: #555; }
